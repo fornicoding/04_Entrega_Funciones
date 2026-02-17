@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vite + TS</title>
+  </head>
+  <body>
+    <div class="turno-display">
+      <h1 id="numero-turno">01</h1>
+      <p class="texto-turno">Por favor, acérquese al mostrador</p>
+      <div class="botones">
+        <button id="btn-restar">-</button>
+        <button id="btn-reset">Reset</button>
+        <button id="btn-sumar">+</button>
+      </div>
+      <div class="personalizado">
+        <p>Puedes introducir aquí un turno específico</p>
+        <input type="text" id="turno-customizado" name="turnocustomizado">
+        <button id="btn-perso">Cambiar</button>
+      </div>
+
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
